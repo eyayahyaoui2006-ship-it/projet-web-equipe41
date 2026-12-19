@@ -1,0 +1,439 @@
+
+/* ===== STYLE GÉNÉRAL ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5ef;
+    color: #1d2b3a;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    
+    text-align: center;
+    color: #17324D;
+    margin: 0 0 0.3rem;
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    color: #176B87;
+}
+
+h3 {
+    color: #B76E42;
+}
+
+p,
+ul,
+ol {
+    text-align: justify;
+}
+
+a {
+    color: #176B87;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #B76E42;
+}
+
+
+/* ===== HEADER ===== */
+
+header {
+    padding: 2rem 1.2rem 1rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+header p {
+    color: #5d6b78;
+    max-width: 60ch;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 1.2rem 3rem;
+}
+
+
+/* ===== LES LIEUX TOURISTIQUES ===== */
+
+.lieu {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.lieu img {
+    width: 40%;
+    height: 250px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    float: right;
+    margin: 0 0 15px 25px;
+}
+
+
+/* ===== GASTRONOMIE ===== */
+
+.couscous,
+.brik,
+.lablabi,
+.bambalouni {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 220px;
+}
+
+.couscous img,
+.brik img,
+.lablabi img,
+.bambalouni img {
+    float: right;
+    width: 300px;
+    height: 250px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 0 0 15px 25px;
+}
+
+.couscous h3,
+.brik h3,
+.lablabi h3,
+.bambalouni h3 {
+    color: #B76E42;
+    margin-bottom: 15px;
+}
+
+.couscous p,
+.brik p,
+.lablabi p,
+.bambalouni p {
+    text-align: justify;
+}
+
+
+/* ===== LISTE DES RESTAURANTS ===== */
+
+.restaurant-select {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin-top: 10px;
+    font: inherit;
+    color: #1d2b3a;
+    background-color: #ffffff;
+    border: 1px solid #d9d4c7;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.couscous label,
+.brik label,
+.lablabi label,
+.bambalouni label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #176B87;
+}
+
+
+/* Lien Google Maps qui apparaît après le choix */
+
+.restaurant-link {
+    margin-top: 12px;
+    text-align: left;
+    min-height: 25px;
+}
+
+.restaurant-link a {
+    display: inline-block;
+    background-color: #176B87;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.restaurant-link a:hover {
+    background-color: #B76E42;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* ===== TRANSPORT ===== */
+
+.tabs {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: 1.2rem 0;
+}
+
+.tabs button {
+    border: 1px solid #d9d4c7;
+    background: #ffffff;
+    color: #1d2b3a;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    font: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background-color: #176B87;
+    color: white;
+}
+
+.tabs button[aria-pressed="true"] {
+    background: #1d2b3a;
+    color: #f7f5ef;
+    border-color: #1d2b3a;
+}
+
+.item {
+    background: #ffffff;
+    border: 1px solid #d9d4c7;
+    border-left: 6px solid #1f6fb2;
+    border-radius: 6px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.8rem;
+}
+
+.item h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+}
+
+.item p {
+    margin: 0.2rem 0;
+    color: #5d6b78;
+}
+
+.item strong {
+    color: #1d2b3a;
+}
+
+.item[hidden] {
+    display: none;
+}
+
+
+/* ===== CHOIX DE DESTINATION ===== */
+
+.finder {
+    margin-top: 2rem;
+    padding: 1rem 1.1rem;
+    border: 1px dashed #d9d4c7;
+    border-radius: 6px;
+}
+
+.finder h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.1rem;
+}
+
+.finder select {
+    width: 100%;
+    padding: 0.6rem;
+    font: inherit;
+    border: 1px solid #d9d4c7;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1d2b3a;
+}
+
+#answer {
+    margin: 0.8rem 0 0;
+    min-height: 3em;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: #5d6b78;
+}
+
+
+/* ===== ACCESSIBILITÉ ===== */
+
+.tabs button:focus-visible,
+select:focus-visible,
+.restaurant-link a:focus-visible {
+    outline: 3px solid #1f6fb2;
+    outline-offset: 2px;
+}
+
+
+/* ===== VERSION MOBILE ===== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 0 0.5rem 2rem;
+    }
+
+    .lieu img,
+    .couscous img,
+    .brik img,
+    .lablabi img,
+    .bambalouni img {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 15px 0;
+    }
+
+    .restaurant-select {
+        max-width: 100%;
+    }
+
+    .tabs button {
+        flex: 1 1 auto;
+    }
+}
+
+
+/* ===== MODE SOMBRE ===== */
+
+@media (prefers-color-scheme: dark) {
+
+    body {
+        background: #141b22;
+        color: #eef1f4;
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: #eef1f4;
+    }
+
+    header p,
+    .item p,
+    footer {
+        color: #9aa7b3;
+    }
+
+    .lieu,
+    .couscous,
+    .brik,
+    .lablabi,
+    .bambalouni {
+        background: #1c252e;
+        color: #eef1f4;
+    }
+
+    .item,
+    select,
+    .tabs button {
+        background: #1c252e;
+        color: #eef1f4;
+        border-color: #2f3b46;
+    }
+
+    .item strong {
+        color: #eef1f4;
+    }
+
+    .tabs button[aria-pressed="true"] {
+        background: #eef1f4;
+        color: #141b22;
+        border-color: #eef1f4;
+    }
+
+    .restaurant-select,
+    .finder select {
+        background: #1c252e;
+        color: #eef1f4;
+        border-color: #2f3b46;
+    }
+}
+/* Carte Google Maps */
+iframe {
+    width: 90%;
+    max-width: 600px;
+    height: 280px;
+    display: block;
+    margin: 25px auto;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Carte Google Maps - Design moderne */
+.map-container {
+    width: 85%;
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 8px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(20, 50, 80, 0.15);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Carte */
+.map-container .map {
+    width: 100%;
+    height: 250px;
+    display: block;
+    border: none;
+    border-radius: 18px;
+}
+
+/* Effet au survol */
+.map-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(20, 50, 80, 0.22);
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+    .map-container {
+        width: 92%;
+        padding: 6px;
+        border-radius: 18px;
+    }
+
+    .map-container .map {
+        height: 210px;
+        border-radius: 14px;
+    }
+}
