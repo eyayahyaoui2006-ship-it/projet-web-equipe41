@@ -1,17 +1,17 @@
-# Projet web – Equipe [41]
+# Projet web – Equipe [NN]
 
 **Thème** : Tunisie Explorer, guide interactif des 24 gouvernorats de la Tunisie (carte, fiches, services, galerie).
 
-**Lien du site en ligne** : (https://eyayahyaoui2006-ship-it.github.io/projet-web-equipe41/)
+**Lien du site en ligne** : https://[nom-utilisateur].github.io/projet-web-equipe[NN]/
 
 ## Membres de l'équipe
 
 | Nom et prénom | Rôle |
 | --- | --- |
-| [Eya yahyaoui] | Chef de projet (responsable) |
-| [Amani dridi] | Intégrateur HTML |
-| [Aya sellami] | Designer CSS |
-| [shaima hbibi] | Développeur JavaScript |
+| [Prénom Nom] | Chef de projet (responsable) |
+| [Prénom Nom] | Intégrateur HTML |
+| [Prénom Nom] | Designer CSS |
+| [Prénom Nom] | Développeur JavaScript |
 
 ## Répartition des tâches
 
