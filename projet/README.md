@@ -8,10 +8,10 @@
 
 | Nom et prénom | Rôle |
 | --- | --- |
-| [Prénom Nom] | Chef de projet (responsable) |
-| [Prénom Nom] | Intégrateur HTML |
-| [Prénom Nom] | Designer CSS |
-| [Prénom Nom] | Développeur JavaScript |
+| [Eya yahayoui] | Chef de projet (responsable) |
+| [Amani dridi] | Intégrateur HTML |
+| [Aya sellami] | Designer CSS |
+| [shaima hbibi ] | Développeur JavaScript |
 
 ## Répartition des tâches
 
