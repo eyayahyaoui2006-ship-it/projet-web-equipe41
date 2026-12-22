@@ -2,7 +2,7 @@
 
 **Thème** : Tunisie Explorer, guide interactif des 24 gouvernorats de la Tunisie (carte, fiches, services, galerie).
 
-**Lien du site en ligne** : https://[nom-utilisateur].github.io/projet-web-equipe[NN]/
+**Lien du site en ligne** : (https://eyayahyaoui2006-ship-it.github.io/projet-web-equipe41/)/
 
 ## Membres de l'équipe
 
