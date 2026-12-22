@@ -1,0 +1,100 @@
+/* ===== style.css : thème clair ===== */
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #24313f; background: #f6f8fb; }
+main { max-width: 1100px; margin: auto; padding: 1.5rem 1rem; }
+h1, h2, h3 { line-height: 1.25; color: #10456b; margin: 0 0 0.8rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+main h2 { border-bottom: 3px solid #f08a5d; display: inline-block; padding-bottom: 0.3rem; }
+a { color: #0b72a8; }
+img { max-width: 100%; }
+.section { margin-bottom: 3rem; scroll-margin-top: 5rem; }
+.aide { color: #66778a; font-size: 0.92rem; }
+
+/* ---------- En-tête ---------- */
+.entete { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.7rem 1.2rem; background: #fff; box-shadow: 0 2px 10px rgba(16, 69, 107, 0.1); }
+.marque { display: flex; align-items: center; gap: 0.6rem; font-size: 1.3rem; font-weight: 700; color: #10456b; text-decoration: none; }
+.drapeau { width: 2.4rem; height: 2.4rem; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.entete ul { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0; padding: 0; list-style: none; }
+.entete nav a { display: block; padding: 0.4rem 0.9rem; border-radius: 20px; color: #24313f; text-decoration: none; }
+.entete nav a:hover, .entete nav a.actif { background: #0b72a8; color: #fff; }
+
+/* ---------- Bannière et boutons ---------- */
+.banniere { text-align: center; padding: 3rem 1.5rem; margin-bottom: 2rem; border-radius: 20px; background: linear-gradient(135deg, #d8f0fb, #ffe9dc); }
+.intro { max-width: 40rem; margin: 0 auto 1.5rem; font-size: 1.15rem; }
+.bouton { display: inline-block; padding: 0.6rem 1.3rem; border: 2px solid #0b72a8; border-radius: 30px; background: #0b72a8; color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.bouton:hover { background: #10456b; border-color: #10456b; color: #fff; }
+.bouton.secondaire { background: #fff; color: #0b72a8; }
+.bouton.secondaire:hover { background: #0b72a8; color: #fff; }
+
+/* ---------- Cartes ---------- */
+.plan { width: 100%; height: 360px; border: 0; border-radius: 16px; }
+.grille-cartes, .galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+.carte-service, .encadre, figure { padding: 1.2rem; border-radius: 16px; background: #fff; box-shadow: 0 4px 16px rgba(16, 69, 107, 0.1); }
+.carte-service { transition: transform 0.2s; }
+.carte-service:hover { transform: translateY(-4px); }
+.encadre { border-left: 5px solid #f08a5d; }
+figure { margin: 0 0 1rem; overflow: hidden; }
+figure img { display: block; width: 100%; height: 220px; object-fit: cover; object-position: center; border-radius: 10px; transition: transform 0.3s; }
+figure:hover img { transform: scale(1.04); }
+figcaption { margin-top: 0.5rem; color: #66778a; font-size: 0.9rem; }
+
+
+/* ---------- Formulaires ---------- */
+.champ { display: flex; flex-direction: column; gap: 0.3rem; }
+label { font-weight: 600; }
+input, select, textarea { width: 100%; padding: 0.6rem; font: inherit; border: 1px solid #c5d3e0; border-radius: 10px; background: #fff; color: inherit; }
+form { display: grid; gap: 1rem; padding: 1.2rem; border-radius: 16px; background: #fff; }
+
+/* ---------- Transport ---------- */
+.barre { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.tabs .bouton { background: #fff; color: #0b72a8; }
+.tabs .bouton[aria-pressed="true"] { background: #0b72a8; color: #fff; }
+.chip { display: inline-block; margin-bottom: 0.5rem; padding: 0.1rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+.r0 { background: #cdeafd; } .r1 { background: #d6f3cd; } .r2 { background: #ffedb8; }
+.r3 { background: #ffd9cc; } .r4 { background: #ecdcff; } .r5 { background: #fff7a8; }
+
+/* ---------- Carte interactive et tableaux (page index) ---------- */
+.carte-grille { display: grid; grid-template-columns: minmax(0, 460px) 1fr; gap: 1.5rem; align-items: start; }
+.carte-img { position: relative; overflow: hidden; background: #fff; border-radius: 16px; aspect-ratio: 228.8 / 462.7; }
+.carte-img img { position: absolute; width: 209.79%; max-width: none; left: -51.88%; top: -1.17%; }
+.carte-img svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cell { stroke: #fff; stroke-width: 0.5; fill-opacity: 0.7; fill-rule: evenodd; cursor: pointer; }
+.cell:hover, .cell.on { fill-opacity: 1; }
+.cell.on { stroke: #10456b; stroke-width: 1.4; }
+.cell.r0 { fill: #7ec8f5; } .cell.r1 { fill: #9be37f; } .cell.r2 { fill: #ffd36b; }
+.cell.r3 { fill: #ff9b7a; } .cell.r4 { fill: #d7a6ff; } .cell.r5 { fill: #fff06b; }
+.pin { cursor: pointer; }
+.pin circle { fill: #fff; stroke: #0b72a8; }
+.pin.on circle { fill: #f08a5d; }
+.pin text { font-size: 6.5px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.pin .nm { display: none; font-size: 4.6px; font-weight: 600; }
+svg.names .pin .nm { display: block; }
+.fiche { padding: 1.2rem; border-radius: 16px; background: #fff; }
+.fiche .big { font-size: 4rem; line-height: 1; }
+.fiche .lien { display: inline-block; margin-top: 0.8rem; padding: 0.5rem 1rem; border-radius: 30px; background: #0b72a8; color: #fff; text-decoration: none; }
+.legende { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+.legende span { display: flex; align-items: center; gap: 0.4rem; }
+.legende i { width: 0.9rem; height: 0.9rem; border-radius: 4px; }
+.table-defilante { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 0.7rem; text-align: left; border-bottom: 1px solid #e3eaf1; }
+th { background: #d8f0fb; }
+
+/* ---------- Pied de page ---------- */
+.pied { margin-top: 2rem; background: #10456b; color: #fff; }
+.pied h2 { color: #fff; font-size: 1.1rem; }
+.pied a { color: #ffd9cc; }
+.pied .aide { color: #d8f0fb; }
+.pied ul { margin: 0; padding: 0; list-style: none; }
+.pied-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; max-width: 1100px; margin: auto; padding: 1.5rem 1rem; }
+.copy { margin: 0; padding: 0.8rem; text-align: center; font-size: 0.85rem; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .carte-grille { grid-template-columns: 1fr; }
+  .entete { justify-content: center; }
+  .plan { height: 260px; }
+}

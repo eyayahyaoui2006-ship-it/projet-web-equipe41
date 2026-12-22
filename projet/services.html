@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Circuits touristiques, cuisine tunisienne et transports"
+    />
+    <title>Services – Tunisie Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Inter:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="marque" href="index.html">
+        <img
+          src="images/flag.png"
+          alt="Drapeau de la Tunisie"
+          class="drapeau"
+        />
+        <span>Tunisie Explorer</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="gouvernorats.html">Gouvernorats</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html" class="actif">Services</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Nos services</h1>
+
+      <section class="section">
+        <h2>Circuits touristiques</h2>
+        <div class="grille-cartes">
+          <article class="carte-service">
+            <h3>Circuit du Nord</h3>
+            <p>Tunis, Carthage, Sidi Bou Saïd et Bizerte.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Circuit du Sahel</h3>
+            <p>Sousse, Monastir, Mahdia et Kairouan.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Circuit du Sud</h3>
+            <p>Gabès, Djerba (Médenine), Tozeur et Douz (Kébili).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Cuisine tunisienne</h2>
+        <p>Les plats à goûter pendant votre voyage :</p>
+        <ul>
+          <li>
+            <strong>Brik</strong> : feuille croustillante farcie à l'œuf et au
+            thon.
+          </li>
+          <li><strong>Ojja</strong> : œufs, tomates et piments.</li>
+          <li><strong>Lablabi</strong> : soupe de pois chiches au pain.</li>
+          <li><strong>Couscous</strong> : semoule et légumes.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Transports à Tunis</h2>
+        <div class="table-defilante">
+          <table>
+            <thead>
+              <tr>
+                <th>Moyen</th>
+                <th>Où le prendre</th>
+                <th>Pour aller à</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>TGM</td>
+                <td>Tunis Marine</td>
+                <td>La Goulette, Carthage, Sidi Bou Saïd, La Marsa</td>
+              </tr>
+              <tr>
+                <td>Métro léger</td>
+                <td>Place de Barcelone, Tunis Marine</td>
+                <td>Bardo, Ariana, Ben Arous, Manouba</td>
+              </tr>
+              <tr>
+                <td>Train SNCFT</td>
+                <td>Gare de Tunis</td>
+                <td>Sousse, Sfax, Bizerte</td>
+              </tr>
+              <tr>
+                <td>Bus Transtu</td>
+                <td>Place de Barcelone, Tunis Marine</td>
+                <td>Presque tous les quartiers</td>
+              </tr>
+              <tr>
+                <td>Louage</td>
+                <td>Moncef Bey, Bab Alioua</td>
+                <td>Les autres villes</td>
+              </tr>
+              <tr>
+                <td>Taxi jaune</td>
+                <td>Partout</td>
+                <td>Compteur allumé avant le départ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aide">
+          Les lignes et les horaires changent : vérifiez sur les sites de la
+          Transtu et de la SNCFT.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Demander un devis</h2>
+        <ol>
+          <li>Choisissez un circuit et le nombre de voyageurs.</li>
+          <li>Envoyez la demande : elle mène à la page Contact.</li>
+          <li>Nous vous répondons par e-mail.</li>
+        </ol>
+        <form action="contact.html" method="get">
+          <div class="champ">
+            <label for="circuit">Circuit</label>
+            <select id="circuit" name="circuit" required>
+              <option value="nord">Circuit du Nord</option>
+              <option value="sahel">Circuit du Sahel</option>
+              <option value="sud">Circuit du Sud</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="personnes">Nombre de voyageurs</label>
+            <input
+              type="number"
+              id="personnes"
+              name="personnes"
+              min="1"
+              max="30"
+              value="2"
+              placeholder="2"
+              required
+            />
+          </div>
+          <div class="actions">
+            <button type="submit" class="bouton">Demander un devis</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <div class="pied-grille">
+        <div>
+          <h2>Tunisie Explorer</h2>
+          <p>
+            Guide interactif des 24 gouvernorats de la Tunisie : carte, fiches,
+            transports et lieux à visiter.
+          </p>
+        </div>
+        <div>
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="gouvernorats.html">Gouvernorats</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Numéros utiles</h2>
+          <ul>
+            <li>SAMU : <a href="tel:190">190</a></li>
+            <li>Garde nationale : <a href="tel:193">193</a></li>
+            <li>Police : <a href="tel:197">197</a></li>
+            <li>Protection civile : <a href="tel:198">198</a></li>
+            <li>Help : <a href="tel:+21650365530">50365530</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">
+        © 2026 Tunisie Explorer – Projet web L2. Tous droits réservés.
+      </p>
+    </footer>
+
+    <script src="java.java"></script>
+  </body>
+</html>
