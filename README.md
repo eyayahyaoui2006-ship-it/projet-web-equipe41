@@ -1,4 +1,4 @@
-# Projet web – Equipe [NN]
+# Projet web – Equipe [41]
 
 **Thème** : Tunisie Explorer, guide interactif des 24 gouvernorats de la Tunisie (carte, fiches, services, galerie).
 
@@ -8,10 +8,10 @@
 
 | Nom et prénom | Rôle |
 | --- | --- |
-| [Prénom Nom] | Chef de projet (responsable) |
-| [Prénom Nom] | Intégrateur HTML |
-| [Prénom Nom] | Designer CSS |
-| [Prénom Nom] | Développeur JavaScript |
+| [Eya yahyaoui] | Chef de projet (responsable) |
+| [Amani dridi] | Intégrateur HTML |
+| [Aya sellami] | Designer CSS |
+| [shaima hbibi] | Développeur JavaScript |
 
 ## Répartition des tâches
 
